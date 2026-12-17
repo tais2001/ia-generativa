@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Arquivos locais / temporários (ajuste se quiser versionar datasets pequenos)
+*.log
+.DS_Store
